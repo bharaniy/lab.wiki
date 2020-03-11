@@ -35,14 +35,19 @@ Before appending the sliced sub-list to the list we have to check whether it is 
 ### Output
 
 
-### 4
-
+### 4) Go to https://catalog.umkc.edu/course-offerings/graduate/comp-sci/ and fetch the course name and overview of course
+*Get the content from the given URL. Scrapp the extracted content using BeautifulSoup. Display the title class and courseblockdesc class.
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/4.PNG)
 ### Output
 ![](https://github.com/bharaniy/lab/blob/master/output/4_output.PNG)
-### 5
-
+### 5) Perform three classification algorithms Naïve Bayes, SVM and KNN on any dataset.
+Import the data from the selected dataset.
+Display the total number of null values in the imported data.
+Drop the null values from the data.
+Find the top 5 most correlated variables to the target.
+Split the data into training and test data.
+Fit the data into three models Navie Bayes, SVM and KNN and calculate Mean Square error.
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/5_1.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/code/5_2.PNG)
@@ -51,7 +56,7 @@ Before appending the sliced sub-list to the list we have to check whether it is 
 ### Output
 ![](https://github.com/bharaniy/lab/blob/master/output/5_real.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/output/5_real2.PNG)
-### 6
+### 6) Apply K-means on the dataset and report which K is the best using the elbow method.
 
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/6.PNG)
@@ -61,7 +66,7 @@ Before appending the sliced sub-list to the list we have to check whether it is 
 ![](https://github.com/bharaniy/lab/blob/master/output/6_1.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/output/6_2.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/output/6_3.PNG)
-### 7
+### 7) Write a program in which take an Input file, use the simple approach to summarize a text file, read the data
 
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/7_1.PNG)
@@ -71,7 +76,7 @@ Before appending the sliced sub-list to the list we have to check whether it is 
 ![](https://github.com/bharaniy/lab/blob/master/output/7.b.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/output/7.c)
 ![](https://github.com/bharaniy/lab/blob/master/output/7.d%2Ce.PNG)
-### 8
+### 8) Create Multiple Regression by choosing a dataset of your choice. Evaluate the model using RMSE and R2.
 
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/8_1.PNG)
