@@ -1,7 +1,7 @@
 # Python and Deep learning program lab-1
 ## Team Members
 ### Mohit Sriram Tirumala Class id:26
-### Bharani
+### Bharani Yellanki Class id:29
 ## Introduction
 In this we report about python and machine learning basic concepts
 ## Objective
@@ -28,14 +28,15 @@ We will be getting familiarized with some concepts of Machine learning such as C
 ![](https://github.com/bharaniy/lab/blob/master/output/2.PNG)
 
 ### Question 3
-
+#In this we are creating lasses of lirary, student, faculty
+#Library clas consist of book details ,student class consists of student details faculty class consists of faculty details.
+#Bools details can be chosen by student
 ### Code
 ![](https://github.com/bharaniy/lab/blob/master/code/3_1.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/code/3_2.PNG)
 ![](https://github.com/bharaniy/lab/blob/master/code/3_3.PNG)
 ### Output
-
-
+![](https://github.com/bharaniy/lab/blob/master/output/3.PNG)
 ### Question 4
 #Get the content from the given URL. 
 #Scrapp the extracted content using BeautifulSoup. 
